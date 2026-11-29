@@ -3498,3 +3498,14 @@ artifacts:
   sources_used:
   - rss
   - events
+- id: e1746478
+  type: daily-newspaper
+  path: output/daily/2026-11-29.html
+  created_at: '2026-11-29T13:56:24.352905+00:00'
+  sections:
+  - news
+  - events
+  item_count: 0
+  sources_used:
+  - rss
+  - events
