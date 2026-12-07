@@ -3575,3 +3575,14 @@ artifacts:
   sources_used:
   - rss
   - events
+- id: fd84a317
+  type: daily-newspaper
+  path: output/daily/2026-12-07.html
+  created_at: '2026-12-07T16:37:43.986621+00:00'
+  sections:
+  - news
+  - events
+  item_count: 0
+  sources_used:
+  - rss
+  - events
