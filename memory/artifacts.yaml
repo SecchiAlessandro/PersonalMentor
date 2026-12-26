@@ -3773,3 +3773,14 @@ artifacts:
   sources_used:
   - rss
   - events
+- id: e402df11
+  type: daily-newspaper
+  path: output/daily/2026-12-26.html
+  created_at: '2026-12-26T11:25:24.688837+00:00'
+  sections:
+  - news
+  - events
+  item_count: 0
+  sources_used:
+  - rss
+  - events
