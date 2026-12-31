@@ -3828,3 +3828,14 @@ artifacts:
   sources_used:
   - rss
   - events
+- id: 66beefed
+  type: daily-newspaper
+  path: output/daily/2026-12-31.html
+  created_at: '2026-12-31T12:51:58.178781+00:00'
+  sections:
+  - news
+  - events
+  item_count: 0
+  sources_used:
+  - rss
+  - events
