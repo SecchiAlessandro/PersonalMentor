@@ -3850,3 +3850,14 @@ artifacts:
   sources_used:
   - rss
   - events
+- id: 5b996ba0
+  type: daily-newspaper
+  path: output/daily/2027-01-02.html
+  created_at: '2027-01-02T11:56:32.043403+00:00'
+  sections:
+  - news
+  - events
+  item_count: 0
+  sources_used:
+  - rss
+  - events
